@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snack Tastic - Cravings Satisfied</title>
+    <meta name="description" content="High-end modern snack restaurant. Order the best burgers, sandwiches, and plates now.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <header class="hero scroll-reveal">
+        <div class="logo-container">
+            <img src="assets/logo.jpg" alt="Snack Tastic Logo" class="logo breathing-animation" onerror="this.src='https://via.placeholder.com/250x250/000/FFB800?text=Snack+Tastic';">
+        </div>
+        <h1 class="headline">Cravings Satisfied.</h1>
+        <div class="hero-ctas">
+            <a href="https://wa.me/96176397997" target="_blank" class="btn btn-primary glow-effect">
+                <i class="fab fa-whatsapp"></i> Order on WhatsApp
+            </a>
+            <a href="https://www.instagram.com/snack___tastic" target="_blank" class="btn btn-secondary glow-effect">
+                <i class="fab fa-instagram"></i> Follow the Taste
+            </a>
+        </div>
+    </header>
+
+    <!-- Menu Section -->
+    <section class="menu-section scroll-reveal" id="menu">
+        <h2 class="section-title">Explore Our Menu</h2>
+        
+        <!-- Tab Navigation -->
+        <div class="menu-tabs">
+            <button class="tab-btn active" data-target="burgers">Burgers</button>
+            <button class="tab-btn" data-target="sandwiches">Sandwiches</button>
+            <button class="tab-btn" data-target="plates">Plates</button>
+            <button class="tab-btn" data-target="salads">Salads</button>
+        </div>
+
+        <!-- Tab Content -->
+        <div class="menu-content">
+            <!-- Burgers -->
+            <div class="tab-pane active" id="burgers">
+                <div class="menu-item card">
+                    <div class="item-info">
+                        <h3 class="item-name">Lebanese Burger</h3>
+                        <p class="item-desc">burger meat, coleslaw, tomato, pickles, onion, ketchup</p>
+                    </div>
+                    <div class="item-price">$5.0</div>
+                </div>
+                <div class="menu-item card">
+                    <div class="item-info">
+                        <h3 class="item-name">Classic Cheeseburger</h3>
+                        <p class="item-desc">meat, cocktail sauce, iceberg, pickles, onion, lettuce, cheese</p>
+                    </div>
+                    <div class="item-price">$5.5</div>
+                </div>
+                <div class="menu-item card">
+                    <div class="item-info">
+                        <h3 class="item-name">Zinger burger</h3>
+                        <p class="item-desc">Chicken crispy, cheddar cheese, barbecue, tortilla chips</p>
+                    </div>
+                    <div class="item-price">$6.5</div>
+                </div>
+                <div class="menu-item card">
+                    <div class="item-info">
+                        <h3 class="item-name">Swiss mushroom</h3>
+                        <p class="item-desc">meat, mushroom sauce, rocca</p>
+                    </div>
+                    <div class="item-price">$6.0</div>
+                </div>
+                <div class="menu-item card">
+                    <div class="item-info">
+                        <h3 class="item-name">Chicken delight</h3>
+                        <p class="item-desc">Chicken breast, iceberg, tomato, pickles, mayo sauce, moutarde</p>
+                    </div>
+                    <div class="item-price">$5.5</div>
+                </div>
+            </div>
+
+            <!-- Sandwiches -->
+            <div class="tab-pane" id="sandwiches">
+                <div class="menu-item card">
+                    <div class="item-info">
+                        <h3 class="item-name">French Fries</h3>
+                        <p class="item-desc">Coleslaw, pickles, garlic, ketchup</p>
+                    </div>
+                    <div class="item-price">$2.5</div>
+                </div>
+                <div class="menu-item card">
+                    <div class="item-info">
+                        <h3 class="item-name">Chicken boneless</h3>
+                        <p class="item-desc">barbecue, cheddar, iceberg, chips</p>
+                    </div>
+                    <div class="item-price">$6.0</div>
+                </div>
+                <div class="menu-item card">
+                    <div class="item-info">
+                        <h3 class="item-name">Fajita</h3>
+                        <p class="item-desc">Bell peppers, mushroom, onion, soya sauce, cheese, avocado sauce</p>
+                    </div>
+                    <div class="item-price">$5.5</div>
+                </div>
+                <div class="menu-item card">
+                    <div class="item-info">
+                        <h3 class="item-name">Taouk</h3>
+                        <p class="item-desc">chicken, coleslaw, fries, pickles, ketchup</p>
+                    </div>
+                    <div class="item-price">$5.0</div>
+                </div>
+                <div class="menu-item card">
+                    <div class="item-info">
+                        <h3 class="item-name">Crispy</h3>
+                        <p class="item-desc">crispy chicken, coleslaw, fries, garlic</p>
+                    </div>
+                    <div class="item-price">$6.0</div>
+                </div>
+                <div class="menu-item card">
+                    <div class="item-info">
+                        <h3 class="item-name">Chicken Sub</h3>
+                        <p class="item-desc">Chicken, garlic, mayo, lettuce, pickles, tomato, onion, cheese</p>
+                    </div>
+                    <div class="item-price">$5.5</div>
+                </div>
+                <div class="menu-item card">
+                    <div class="item-info">
+                        <h3 class="item-name">Snack Tastic</h3>
+                        <p class="item-desc">Chicken, lettuce, pickles, mayo, mango sauce</p>
+                    </div>
+                    <div class="item-price">$6.0</div>
+                </div>
+                <div class="menu-item card">
+                    <div class="item-info">
+                        <h3 class="item-name">Chicken Tandoori</h3>
+                        <p class="item-desc">seasoning tandouri, tomato, lettuce pickles, mozzarella</p>
+                    </div>
+                    <div class="item-price">$5.5</div>
+                </div>
+            </div>
+
+            <!-- Plates -->
+            <div class="tab-pane" id="plates">
+                <div class="menu-item card">
+                    <div class="item-info">
+                        <h3 class="item-name">Crispy</h3>
+                        <p class="item-desc">Chicken crispy, fries, coleslaw, garlic</p>
+                    </div>
+                    <div class="item-price">$11.0</div>
+                </div>
+                <div class="menu-item card">
+                    <div class="item-info">
+                        <h3 class="item-name">Taouk</h3>
+                        <p class="item-desc">Chicken, fries, coleslaw, pickles, garlic</p>
+                    </div>
+                    <div class="item-price">$10.0</div>
+                </div>
+                <div class="menu-item card">
+                    <div class="item-info">
+                        <h3 class="item-name">Chicken Mushroom</h3>
+                        <p class="item-desc">Chicken breast, mushroom sauce, sauted vegetables, fries</p>
+                    </div>
+                    <div class="item-price">$13.0</div>
+                </div>
+                <div class="menu-item card">
+                    <div class="item-info">
+                        <h3 class="item-name">Fajita</h3>
+                        <p class="item-desc">Chicken fajita, cheese, avocado sauce, salad</p>
+                    </div>
+                    <div class="item-price">$11.0</div>
+                </div>
+            </div>
+
+            <!-- Salads -->
+            <div class="tab-pane" id="salads">
+                <div class="menu-item card">
+                    <div class="item-info">
+                        <h3 class="item-name">Chicken Ceasar Salad</h3>
+                        <p class="item-desc">chicken breast, iceberg, croutons, parmesan</p>
+                    </div>
+                    <div class="item-price">$6.5</div>
+                </div>
+                <div class="menu-item card">
+                    <div class="item-info">
+                        <h3 class="item-name">Tuna Salad</h3>
+                        <p class="item-desc">Tuna, iceberg, cucumber, sweet corn, mushroom, black olives</p>
+                    </div>
+                    <div class="item-price">$6.5</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Spacing for fixed footer -->
+    <div style="height: 80px;"></div>
+
+    <!-- Sticky Footer -->
+    <nav class="sticky-footer">
+        <a href="tel:+96176397997" class="footer-link">
+            <i class="fas fa-phone-alt"></i>
+            <span>Call Now</span>
+        </a>
+        <a href="#menu" class="footer-link">
+            <i class="fas fa-utensils"></i>
+            <span>Menu</span>
+        </a>
+        <a href="https://www.instagram.com/snack___tastic" target="_blank" class="footer-link">
+            <i class="fab fa-instagram"></i>
+            <span>Instagram</span>
+        </a>
+    </nav>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
